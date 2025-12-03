@@ -61,4 +61,5 @@ jobs:
           app-name: 'nexia-ue'
           slot-name: 'Production'
           package: .
+
           
